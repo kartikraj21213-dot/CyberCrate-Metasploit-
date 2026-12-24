@@ -1,0 +1,46 @@
+﻿# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/*
+
+# Local application data and databases
+data/*
+!data/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated audit reports
+reports/*
+!reports/.gitkeep
+
+# Build and distribution output
+build/
+dist/
+*.spec
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE settings
+.idea/

@@ -1,0 +1,17 @@
+﻿{
+    "name": "CyberCrate",
+    "version": "1.0.0",
+    "codename": "Project Genesis",
+    "description": "Portable Defensive Security Framework",
+    "interface": "terminal",
+    "max_distribution_size_mb": 600,
+    "default_language": "en",
+    "database": {
+        "type": "sqlite",
+        "path": "data/cybercrate.db"
+    },
+    "logging": {
+        "enabled": true,
+        "path": "logs/cybercrate.log"
+    }
+}
